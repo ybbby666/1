@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.dormRepairing.mapper.RepairOrderMapper">
+
+    <insert id="insert" useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO repair_order (order_no, user_id, equipment_type, description, status)
+        VALUES (#{orderNo}, #{userId}, #{equipmentType}, #{description}, #{status})
+    </insert>
+
+    <select id="findById" resultType="com.dormRepairing.RepairOrder">
+        SELECT * FROM repair_order WHERE id = #{id}
+    </select>
+
+    <select id="findByUserId" resultType="com.dormRepairing.RepairOrder">
+        SELECT * FROM repair_order
+        WHERE user_id = #{userId}
+        ORDER BY id DESC
+    </select>
+
+    <select id="findAll" resultType="com.dormRepairing.RepairOrder">
+        SELECT r.*, u.account as userName
+        FROM repair_order r
+        LEFT JOIN user u ON r.user_id = u.id
+        <if test="status != null and status != 0">
+            WHERE r.status = #{status}
+        </if>
+        ORDER BY r.id DESC
+    </select>
+
+    <update id="updateStatus">
+        UPDATE repair_order
+        SET status = #{param2}
+        WHERE id = #{param1}
+    </update>
+
+    <delete id="deleteById">
+        DELETE FROM repair_order WHERE id = #{id}
+    </delete>
+
+</mapper>
