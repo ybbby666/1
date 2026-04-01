@@ -1,0 +1,12 @@
+com\dormrepairing\controller\RepairOrderController.class
+com\dormrepairing\DormRepairApplication.class
+com\dormrepairing\mapper\UserMapper.class
+com\dormrepairing\service\impl\UserServiceImpl.class
+com\dormrepairing\service\RepairOrderService.class
+com\dormrepairing\poto\User.class
+com\dormrepairing\service\impl\RepairOrderServiceImpl.class
+com\dormrepairing\service\UserService.class
+com\dormrepairing\controller\UserController.class
+com\dormrepairing\mapper\RepairOrderMapper.class
+com\dormrepairing\poto\Result.class
+com\dormrepairing\poto\RepairOrder.class

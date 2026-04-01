@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="AutomaticModuleUnloader">
+    <loaded-modules>
+      <module name="Project1" />
+    </loaded-modules>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5b1aac38-22b6-494c-863f-b49ad09d41ec" name="更改" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/data_source_mapping.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dbnavigator.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sqldialects.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Project1.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dormRepair/src/main/java/com/dormrepairing/config/CorsConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dormRepair/src/main/java/com/dormrepairing/config/WebConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dormRepair/src/main/java/com/dormrepairing/controller/RepairOrderController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dormRepair/src/main/java/com/dormrepairing/controller/UploadController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dormRepair/src/main/java/com/dormrepairing/controller/UserController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dormRepair/src/main/java/com/dormrepairing/controller/loginController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dormRepair/src/main/java/com/dormrepairing/exception/BusinessException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dormRepair/src/main/java/com/dormrepairing/exception/GlobalExceptionHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dormRepair/src/main/java/com/dormrepairing/intercepter/DemoInterceptor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dormRepair/src/main/java/com/dormrepairing/intercepter/TokenIntercepter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dormRepair/src/main/java/com/dormrepairing/mapper/RepairOrderMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dormRepair/src/main/java/com/dormrepairing/mapper/UserMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dormRepair/src/main/java/com/dormrepairing/pojo/LoginInfo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dormRepair/src/main/java/com/dormrepairing/pojo/RepairOrder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dormRepair/src/main/java/com/dormrepairing/pojo/Result.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dormRepair/src/main/java/com/dormrepairing/pojo/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dormRepair/src/main/java/com/dormrepairing/service/RepairOrderService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dormRepair/src/main/java/com/dormrepairing/service/UserService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dormRepair/src/main/java/com/dormrepairing/service/impl/RepairOrderServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dormRepair/src/main/java/com/dormrepairing/service/impl/UserServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dormRepair/src/main/java/com/dormrepairing/utils/JwtUtils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dormRepair/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dormRepair/src/main/resources/logback.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dormRepair/src/test/java/com/dormrepairing/JwtTest.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="customMavenHome" value="D:\y'b\Documents\apache-maven-3.9.14" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
+        <option name="userSettingsFile" value="D:\y'b\Documents\apache-maven-3.9.14\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="3BNiLdKmCYJYI7Pw7KAVxEjxPvy" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;JUnit.JwtTest.JwtTestGenerate.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.JwtTest.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.dormRepair [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.dormRepair [compile].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.dormRepair [test].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Spring Boot.DormRepairApplication.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;项目&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.itangcent.idea.plugin.configurable.AccountConfigurable.apifox&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql&quot;
+    ],
+    &quot;com.intellij.ide.scratch.LRUPopupBuilder$1/SQL 方言&quot;: [
+      &quot;MySQL&quot;
+    ]
+  }
+}</component>
+  <component name="RunAnythingCache">
+    <myKeys>
+      <visibility group="Gradle 任务" flag="true" />
+      <visibility group="Grunt" flag="true" />
+      <visibility group="Gulp" flag="true" />
+      <visibility group="HTTP 请求" flag="true" />
+      <visibility group="Maven 目标" flag="true" />
+      <visibility group="Node.js" flag="true" />
+      <visibility group="com.intellij.httpClient.http.request.run.HttpRequestRunAnythingProvider" flag="true" />
+      <visibility group="com.intellij.ide.actions.runAnything.RunAnythingRunConfigurationProvider" flag="true" />
+      <visibility group="com.intellij.ide.actions.runAnything.activity.RunAnythingRecentProjectProvider" flag="true" />
+      <visibility group="com.intellij.lang.javascript.buildTools.grunt.GruntRunAnythingProvider" flag="true" />
+      <visibility group="com.intellij.lang.javascript.buildTools.gulp.GulpRunAnythingProvider" flag="true" />
+      <visibility group="com.intellij.lang.javascript.buildTools.npm.NpmRunAnythingProvider.Npm" flag="true" />
+      <visibility group="com.intellij.lang.javascript.buildTools.npm.NpmRunAnythingProvider.Pnpm" flag="true" />
+      <visibility group="com.intellij.lang.javascript.buildTools.npm.NpmRunAnythingProvider.Yarn" flag="true" />
+      <visibility group="com.jetbrains.nodejs.execution.NodeRunAnythingProvider" flag="true" />
+      <visibility group="npm" flag="true" />
+      <visibility group="org.jetbrains.idea.maven.execution.MavenRunAnythingProvider" flag="true" />
+      <visibility group="org.jetbrains.plugins.gradle.execution.GradleRunAnythingProvider" flag="true" />
+      <visibility group="pnpm" flag="true" />
+      <visibility group="yarn" flag="true" />
+      <visibility group="最近的项目" flag="true" />
+      <visibility group="运行配置" flag="true" />
+    </myKeys>
+    <option name="myCommands">
+      <command value="a" />
+    </option>
+  </component>
+  <component name="RunManager" selected="Spring Boot.DormRepairApplication">
+    <configuration name="JwtTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="dormRepair" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.dormrepairing.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.dormrepairing" />
+      <option name="MAIN_CLASS_NAME" value="com.dormrepairing.JwtTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="JwtTest.JwtTestGenerate" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="dormRepair" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.dormrepairing.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.dormrepairing" />
+      <option name="MAIN_CLASS_NAME" value="com.dormrepairing.JwtTest" />
+      <option name="METHOD_NAME" value="JwtTestGenerate" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DormRepairApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="dormRepair" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.dormrepairing.DormRepairApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DormRepairApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="dormRepair" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.dormrepairing.DormRepairApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.JwtTest.JwtTestGenerate" />
+        <item itemvalue="JUnit.JwtTest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.28238.7" />
+        <option value="bundled-js-predefined-d6986cc7102b-a71380e98a7c-JavaScript-IU-252.28238.7" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="5b1aac38-22b6-494c-863f-b49ad09d41ec" name="更改" comment="" />
+      <created>1774335875104</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1774335875104</updated>
+      <workItem from="1774335876047" duration="12242000" />
+      <workItem from="1774400147248" duration="13923000" />
+      <workItem from="1774440993682" duration="1440000" />
+      <workItem from="1774507793607" duration="677000" />
+      <workItem from="1774508479878" duration="6218000" />
+      <workItem from="1774582854569" duration="12868000" />
+      <workItem from="1774667361070" duration="4706000" />
+      <workItem from="1774698524805" duration="662000" />
+      <workItem from="1774835705946" duration="23357000" />
+      <workItem from="1774927170308" duration="750000" />
+      <workItem from="1774927942442" duration="12032000" />
+      <workItem from="1774951634423" duration="960000" />
+      <workItem from="1774957787090" duration="749000" />
+      <workItem from="1775024271521" duration="917000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>

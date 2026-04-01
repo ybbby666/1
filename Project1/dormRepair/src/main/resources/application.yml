@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: dormRepair
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/dormmenting
+    username: root
+    password: 123456
+mybatis:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+    #驼峰
+    map-underscore-to-camel-case: true
+    spring:
+      # 静态资源映射（用于访问上传的图片）
+      web:
+        resources:
+          static-locations: file:D:/images/,classpath:/static/
+      # 访问路径
+      mvc:
+        static-path-pattern: /images/**
+
+
